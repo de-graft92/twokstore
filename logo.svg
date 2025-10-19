@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="420" height="120" viewBox="0 0 420 120">
+  <defs><linearGradient id="g" x1="0" x2="1"><stop offset="0" stop-color="#214a66"/><stop offset="1" stop-color="#b58b2d"/></linearGradient></defs>
+  <rect width="420" height="120" rx="12" fill="white"/>
+  <g transform="translate(24,12)">
+    <rect x="0" y="0" width="64" height="88" rx="10" fill="url(#g)"/>
+    <rect x="8" y="8" width="48" height="72" rx="6" fill="white"/>
+    <circle cx="32" cy="16" r="4" fill="url(#g)"/>
+    <rect x="18" y="-12" width="28" height="12" rx="6" fill="#b58b2d"/>
+  </g>
+  <g transform="translate(110,30)">
+    <text x="0" y="0" font-family="Arial, sans-serif" font-size="22" fill="#214a66" font-weight="700">TwoK Store</text>
+    <text x="0" y="28" font-family="Arial, sans-serif" font-size="12" fill="#b58b2d">Affordable • Reliable • Quality</text>
+  </g>
+</svg>
